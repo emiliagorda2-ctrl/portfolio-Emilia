@@ -1,0 +1,11 @@
+"nom": "Emilia GORDA",
+ "metier": "Designer d'espace", 
+"accroche": "Architecture intérieure et scénographie sur la Côte d'Azur.",
+"a_propos": "Diplômé en design d'espace, je travaille sur des projets d'architecture intérieure et de scénographie, du concept aux plans d'exécution.", 
+"email": "emilia.gorda2@gmail.com", 
+"telephone": "06 95 29 77 35", 
+"ville": "Nice", 
+"instagram": "x", 
+"behance": "x",
+ "logiciels": ["SketchUp", "D5 Render", "AutoCAD", "Photoshop","Illustrator","Indesign"],
+ "projets": ["Horizon", "Re-Spire", "Au bout du rouleau"] 

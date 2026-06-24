@@ -1,0 +1,8 @@
+ "titre": "Au bout du rouleau",
+ "discipline": "Retail", 
+"annee": 2024,
+ "lieu": "Nice", 
+"surface": "130 m²",
+ "description": "Le projet propose la première boutique éphémère / atelier de la marque Jocelyn Delcasso, un espace hybride dédié à la vente et à la confection. Pensé comme un lieu évolutif, il accompagne le renouvellement des collections tous les six mois et met en valeur le savoir-faire artisanal à travers une expérience sensible. L’aménagement s’inspire de l’univers méditerranéen de la marque, évoquant la Provence par les couleurs, les matières et la lumière. Il s’inscrit dans une démarche durable, intégrant des matériaux issus de l’upcycling, en écho au travail de l’artiste. Les rouleaux en carton deviennent un élément structurel du projet, générant cloisons et dispositifs spatiaux. Un atelier modulable occupe le cœur du dispositif, fonctionnant comme un espace de création et de présentation grâce à une table évolutive adaptant les usages du lieu. Un mobilier sur mesure, conçu à partir des rouleaux en carton grande échelle, constitue un élément central de l’espace. Véritable structure organisatrice, il rythme le parcours des visiteurs et articule les différentes fonctions de la boutique. Il intègre des étagères, une penderie et divers dispositifs de display, permettant à la fois la présentation des collections et leur mise en scène. Par son caractère à la fois fonctionnel et scénographique, ce mobilier affirme l’identité du projet et renforce la cohérence entre espace de vente et univers de marque.”
+"images": ["Delcasso_axono.jpg", "Delcasso_plan.jpg", "Delcasso_plan_module.jpg","Delcasso_3d_1.png","Delcasso_3d_2.png"] 
+

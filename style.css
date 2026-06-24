@@ -1,0 +1,59 @@
+/*
+Réglages visuels :
+- police principale et typographie
+- couleurs de fond, texte et accent
+- arrondis des coins et épaisseur des bordures
+- espacement global
+*/
+:root {
+  --font-principale: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --color-fond: #fbfaf8;
+  --color-texte: #1f1c1a;
+  --color-texte-secondaire: #57524c;
+  --color-accent: #8b6245;
+  --color-separateur: #d8d0c8;
+  --color-carte: #ffffff;
+  --bord-radius: 1.25rem;
+  --bord-thickness: 1px;
+  --spacing-section: 2.5rem;
+}
+
+body {
+  font-family: var(--font-principale);
+  background-color: var(--color-fond);
+  color: var(--color-texte);
+}
+
+.section-space {
+  margin-bottom: var(--spacing-section);
+}
+
+.card,
+.list-group-item,
+footer {
+  border-radius: var(--bord-radius);
+}
+
+.card-img-top,
+.gallery-image {
+  width: 100%;
+  object-fit: cover;
+  border-radius: var(--bord-radius);
+}
+
+.project-card-image {
+  min-height: 240px;
+  max-height: 320px;
+}
+
+.border-soft {
+  border: var(--bord-thickness) solid var(--color-separateur) !important;
+}
+
+.text-accent {
+  color: var(--color-accent) !important;
+}
+
+small.text-muted {
+  color: var(--color-texte-secondaire);
+}
